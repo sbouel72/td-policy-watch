@@ -1,17 +1,12 @@
-# TD Global Policy Watch — 2026-11-28 15:00 UTC
+# TD Global Policy Watch — 2026-11-28 23:21 UTC
 
-## New worldwide signal items (1)
-_Unverified news signal — check each before citing in an episode._
-
-### CA
-- [Saskatchewan introduces proposed changes to Adoption Act - CTV News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQLTN6X3plUnhVRzg0X0lUWWZjN0tSQzRrUndnbXhMLVREMmRzZ0NjWURIUGhsWW9DMXVXZzd6RHl6Yk5LTk5sWkV2STBKUE9NZFBfODhSOEdETElJLTZNYWRWOGs2X3lYT29CLXBmTzEyeWlHOHU4U1U4RG02S08zdWljQkJza0ItWU4ydVByR1VIQ3ltYlNmVG1LMA?oc=5) — CTV News (Tue, 24 Nov 2026 00:44:00 GMT) — topic: _birth parent registry law_
-
+No new items this run.
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-11-28 15:00 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-11-28 23:20 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
