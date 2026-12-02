@@ -1,20 +1,20 @@
-# TD Global Policy Watch — 2026-12-01 00:58 UTC
+# TD Global Policy Watch — 2026-12-02 01:09 UTC
 
 ## New worldwide signal items (2)
 _Unverified news signal — check each before citing in an episode._
 
 ### AU
-- [Korea removes ‘out of wedlock’ label from birth registration forms - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1N2cEVROXJmeWo4RklrVmF3UHpfTkxmZ3dCajhaYjhOc3hXeXpXQlIybS1pcVN0cjIyR00wNUNyMUsxWHFJNUVOT24yRjl6VjRBMl9FTmh1S3FvTlBFTW8xWW9oWWx3SXB2MzNfRm9KLVhmSkluTTN1cDFnUzZlOTlMMWtST0dfTVRxOTMzUTA1eWVFVUs3N1VmVjdDWVdjVE56b1o1czVOakZjTmJaaUZhc0w?oc=5) — Korea JoongAng Daily (Mon, 30 Nov 2026 05:52:34 GMT) — topic: _birth parent registry law_
+- [US Explains How Foreign-Born Children Can Become Part of American Families Through Adoption - Yen News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUlDLWJ0YW5FYVBhT1NiQTE1NGdyU1dvaUVVUlJfak8xU2RuTE1ha2x1RnFxdGtuMEI0ek1rWFdUamVkZzN4QjFLNXlwRWxJU0xscHNvT1BfYjlZclVPcDFzVkxTbU1yLVdVbmkxOWVmMEI4SmdXRGZLZmlDM0RiTkxBeWt0UWJYaEdiVzRQRWstQ3dRX3ZNbXNBTGZMMmFIYlBYRQ?oc=5) — Yen News (Tue, 01 Dec 2026 11:01:46 GMT) — topic: _intercountry adoption suspended_
 
 ### US
-- [Former ‘RHOC' star Katie Ginella to travel across South Korea in search of biological family - NBC New York](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQl9pZlNabFlCTlBqSkpYcEZWdWRJYmc3czA2bFBES1Npc1pMclNkNTN3NkxGa0dtcS10eHJXMXJuUGwyWGlfMWlrT21TYVF3WHVSTlZybjhDTjhsWEdZLVNXVDQ2bzdJQmd6MXk4ZFY5N0dkWUxlRktXaDRPVkhFeHA3NW5ZZFg3bzM5UlN1a1E4NDRZajdpNC1kZ1JjT1JfZWQxYnptaEVOX3ZDSzNCaEFLYU1OS2h5NzI4UmhycS3SAcgBQVVfeXFMUGZNaDRMTkxJMWFkbDhKckVHQkhHZjhxVWM0WHBCbzFSNW1HbUg5dXIyWWxXaFF0MVNaNXIyQ2gtUWFZLVVWdExyZVM4RDlnVGxFbXRiazlUR1ZaRVRVT1FYUGduVTJ0bE9VajJHOHR1cXZaMHlNV1ZIZC10bzFRVXdkYXFjdmh2V2RUU1dfQU5hbFhXT0kyMW1SYWxsNlA3RWtMMUpUM29zSTgxZTZjbHVSZG1Lb1BjMkFNTUFDdFI5SWlXOWFrUkM?oc=5) — NBC New York (Mon, 30 Nov 2026 14:23:27 GMT) — topic: _adoption agency investigation fraud_
+- [Agentic Commerce Needs Better Fraud Controls, Not More Friction - Center for Data Innovation](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSGtjaUpmdmp2TEJhcjFZQXVsRGxraWZVcGE3TENmR2Q1MVZFeXNqN2xOWWRoVTJrclUxNjhoT0xYWEVhZVZadTJRTndpV2d6SzBjQVNzdkh1TE1jLUZzaFpwV1pHY1NzYVI2WUM5N1NOc2NGNlZNeXFzM0V4MlJoMFVCakVCSHZ6eGJfbjRzeXZhdFZ5WkVabE5mclN2YjQ?oc=5) — Center for Data Innovation (Mon, 30 Nov 2026 19:51:10 GMT) — topic: _adoption agency investigation fraud_
 
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-01 00:58 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-02 01:08 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
