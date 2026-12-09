@@ -1,12 +1,17 @@
-# TD Global Policy Watch — 2026-12-09 03:12 UTC
+# TD Global Policy Watch — 2026-12-09 19:56 UTC
 
-No new items this run.
+## New worldwide signal items (1)
+_Unverified news signal — check each before citing in an episode._
+
+### AU
+- [Adoption Matters: Why sealed adoption records belong in the dustbin of history - Live Action](https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVJveEVIRkV4alJyNFcyU25LVTF1TXo3N2otZWdaMG15TmlIWTA1N1FfcW42TmJOTURPTkdXT2pUSUw5aFVQQkJpQkpkckc2T3oza0NCMGE2VTZMTHZ1RmRHamRUNWMzSFhfQ2dRVVVEUF8xSFhTVGJvcS04a3QtZW1jSFk?oc=5) — Live Action (Wed, 09 Dec 2026 14:50:02 GMT) — topic: _sealed adoption records_
+
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-09 03:11 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-09 19:55 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
