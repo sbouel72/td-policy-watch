@@ -1,17 +1,12 @@
-# TD Global Policy Watch — 2026-12-18 03:53 UTC
+# TD Global Policy Watch — 2026-12-18 11:58 UTC
 
-## New worldwide signal items (1)
-_Unverified news signal — check each before citing in an episode._
-
-### IE
-- [Ukraine makes record EU progress but anti-corruption reforms still lag - The Kyiv Independent](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXBYQzFjWU9Ta1ZPdDNCRVItN2hvREJCQXpJX2Y4N1BwUDBXNEZJdUFNaXRWbHpkd0xTckFpUjV5QlpFVG14Z2d1RjNMX1JQMG9UZW0xZnBkNnJ3cXZzTWFHMU1haHRDX1FScGMxZV9Zd0xMUG1wZko4RVlGUXB2T0JZZHdFTGZnVXBIZGlkQy00VXBHd3drM2xlYlBBYWdu?oc=5) — The Kyiv Independent (Sat, 12 Dec 2026 16:31:06 GMT) — topic: _closed adoption records reform_
-
+No new items this run.
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-18 03:53 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-18 11:57 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
