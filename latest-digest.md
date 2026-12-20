@@ -1,17 +1,12 @@
-# TD Global Policy Watch — 2026-12-19 20:52 UTC
+# TD Global Policy Watch — 2026-12-20 03:37 UTC
 
-## New worldwide signal items (1)
-_Unverified news signal — check each before citing in an episode._
-
-### AU
-- [Georgia’s Stray-Animal Reform Needs a Record that Follows Each Dog - Georgia Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSEExNnFGLTExUFJUSV9BNW1oUEw0X3RvMjQwNjlOUFNad3RuR0x0ZTJudWdCMU9nWjJmeWUtUi1GTjhLODB3WGJxNG0tYUlOYVFNZzRqdXlDUFNUS1pLU01fYmdiS3pjVDV2NHluRXVBUVQ3bmlma2Y3Ymd3RnFJVnIwY1UzRXZMYlctNW9IbnYxNjZz?oc=5) — Georgia Today (Thu, 17 Dec 2026 15:31:27 GMT) — topic: _closed adoption records reform_
-
+No new items this run.
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-19 20:51 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-20 03:36 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
