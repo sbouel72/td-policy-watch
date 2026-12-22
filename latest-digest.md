@@ -1,12 +1,17 @@
-# TD Global Policy Watch — 2026-12-22 13:28 UTC
+# TD Global Policy Watch — 2026-12-22 22:43 UTC
 
-No new items this run.
+## New worldwide signal items (1)
+_Unverified news signal — check each before citing in an episode._
+
+### AU
+- [Egypt’s Tax Reform: Turning Digital Records Into Revenue Gains - آراب فاينانس](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2VqSk9JOThfS0FTa05ybWtjckNhWUhRWjRzVTV3eXF2U2p6aGQzS3JQZnRuLWxjUjBOQVlNZHRXQWJJeTBLS09qY2dWYVpJdE9EYnd1MDEyeW9IX1dkdVdLRFYwQ3VaM2w2SHN1OUpBUlBFM1BNeFptOHgzbGJqMkp3MHhyWjVCOWNkNlFnektLLXRyN3JfZzVKWU9Ld3Zkcjl1a0l5bVpnUQ?oc=5) — آراب فاينانس (Sat, 19 Dec 2026 20:28:35 GMT) — topic: _closed adoption records reform_
+
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-22 13:27 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-22 22:43 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
