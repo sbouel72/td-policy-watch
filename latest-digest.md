@@ -1,17 +1,12 @@
-# TD Global Policy Watch — 2026-12-22 00:02 UTC
+# TD Global Policy Watch — 2026-12-22 13:28 UTC
 
-## New worldwide signal items (1)
-_Unverified news signal — check each before citing in an episode._
-
-### US
-- [Polish court orders city to register lesbian couple’s baby’s birth certificate in historic victory - LGBTQ Nation](https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlZzcC1YOVZOd0F0TE9teUFRVTk0TzZlRjFtTUVtNWtyUV9OOWlubEY0R0RUX3F1aXZEQXZLNV9mREt0Y01rMGRQYnhQTlFhNzNNMnloMG84bWhwbTR2el9RU08zaU1TcDRDWnozQUdpbHZnNWFiT3NvZTJmV0dhWnJiRW13Z3RoNUlTWjYtOTRjZkMwMmtuQzVhaHMtMEoxaTVJbUNTcDYwRVZQN2JteXdWRjAzSkRnaUpoT01Kc0JQMlE0YUlYTlVUS0d5dw?oc=5) — LGBTQ Nation (Mon, 21 Dec 2026 13:00:00 GMT) — topic: _birth parent registry law_
-
+No new items this run.
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-22 00:01 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-22 13:27 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
