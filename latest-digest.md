@@ -1,17 +1,18 @@
-# TD Global Policy Watch — 2026-12-22 22:43 UTC
+# TD Global Policy Watch — 2026-12-23 04:45 UTC
 
-## New worldwide signal items (1)
+## New worldwide signal items (2)
 _Unverified news signal — check each before citing in an episode._
 
-### AU
-- [Egypt’s Tax Reform: Turning Digital Records Into Revenue Gains - آراب فاينانس](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2VqSk9JOThfS0FTa05ybWtjckNhWUhRWjRzVTV3eXF2U2p6aGQzS3JQZnRuLWxjUjBOQVlNZHRXQWJJeTBLS09qY2dWYVpJdE9EYnd1MDEyeW9IX1dkdVdLRFYwQ3VaM2w2SHN1OUpBUlBFM1BNeFptOHgzbGJqMkp3MHhyWjVCOWNkNlFnektLLXRyN3JfZzVKWU9Ld3Zkcjl1a0l5bVpnUQ?oc=5) — آراب فاينانس (Sat, 19 Dec 2026 20:28:35 GMT) — topic: _closed adoption records reform_
+### GB
+- [Twelve Bills passed as Dewan Negara wraps up 2026 with reforms for education, working mothers - Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXNidm4zNm1qMGt4TFE2cURPNDZiQjgzX0xNQjIxWXlvem52T1lrZm5pblRtbnJPajJLaXYzbFhJd2kwczdDalQ0SU5qbzBFYlFrdGVfX3VOZ2NOMU53ZHMtbVVpd1NyejM1ejZMa0FFOFBTMlA1QVRpY2JpYVUwOVg3bnZWcFhENnNTRjNBSlVSYnhKWnJzYVQtOHhJUG5INVpDVVJWbDY2WW5HSmo0ZnlHbzJOZUE?oc=5) — Newswav (Wed, 23 Dec 2026 01:08:00 GMT) — topic: _closed adoption records reform_
+- [Justin Fulcher on Defense Tech Adoption and Acquisition Reform - The Katy News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWl9OYVVVOWZlNHdwRk5rVERIVm9CY3hKa0oxNWVfRi00VkhLOHBub19xcVZTVVV2RzU0MHExMGVUVkd4UzlXZ0hTdHo4dmZSUWNuZmdzMGxIVHpPR3ZnUGJENV9lQTI4b1F0Z1ltc0h2TVIzQXVoRTRBclI4QVZIMDM4bHc2ZlY2V095YTI0cDlxVWEwU3NQMC1nWXFXNlYtYkE?oc=5) — The Katy News (Tue, 22 Dec 2026 00:49:48 GMT) — topic: _closed adoption records reform_
 
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-22 22:43 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-23 04:44 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
