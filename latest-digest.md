@@ -1,17 +1,12 @@
-# TD Global Policy Watch — 2026-12-24 13:13 UTC
+# TD Global Policy Watch — 2026-12-24 22:28 UTC
 
-## New worldwide signal items (1)
-_Unverified news signal — check each before citing in an episode._
-
-### CA
-- [Poland: Court orders recognition of first birth certificate with same-sex parents - Crux: Covering all things Catholic](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUGxTWV9uc2dJUW9fMlQ5dkJNdDlrZkpoblZGOEVHVzlqY0hXWktVV05nRjlNQllzc0YtUE1zSG9GaVRaR3h1dlZnZWVlc3lvbWgzdXphX2p2RU5JYnliYTNKRF9FUEt2ZGVENWsweDNqZDVwYXZ4Wnl3MnoyMHZrQ0RlZVI4R3otNGpTejZ2Vy1mTGJlNjU0M29FZHF2SHI1TGgwN1ZBZEoxaDVyN3VQcjBTTWRkbGNxU3V3Zi1nQURrRDNR?oc=5) — Crux: Covering all things Catholic (Mon, 21 Dec 2026 14:00:53 GMT) — topic: _birth parent registry law_
-
+No new items this run.
 ---
 
 ## AALS v2.0 — mechanism analyzer status
 _Separate subsystem: citation-gated comparative analysis of adoption record-access mechanisms. Regenerated fresh each run from `state/mechanism-dataset.json`; makes no claim about intent or coordination. Full methodology in README.md._
 
-# AALS v2.0 — Mechanism Analysis — 2026-12-24 13:12 UTC
+# AALS v2.0 — Mechanism Analysis — 2026-12-24 22:28 UTC
 
 **Dataset:** 2 verified of 2 rows (0 awaiting source/verification).
 
