@@ -140,7 +140,8 @@ def analyze_effect_equivalence(rows):
                     for m in group
                 ],
                 "statement": "{} verified mechanisms across {} jurisdictions "
-                             "produce the same documented effect: {}.".format(
+                             "share the effect category {}. A shared category does "
+                             "not make them equivalent.".format(
                                  len(group), len(jurisdictions), effect),
             })
     return findings
@@ -184,6 +185,8 @@ def build_report(data):
             "unverified_rows": total - len(rows),
             "integrity_problems": problems,
         },
+        "comparison_note": data.get("comparison_note"),
+        "laws": rows,
         "structural_equivalences": analyze_effect_equivalence(rows),
         "phase_timing": analyze_phase_timing(rows),
         "disclaimer": "This report describes DOCUMENTED mechanism effects and "
@@ -194,45 +197,33 @@ def build_report(data):
 
 
 def render_markdown(report):
-    ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    L = ["# AALS v2.0 — Mechanism Analysis — {}".format(ts), ""]
+    """The digest section: one row per verified law, each citation printed once.
+    Grouping and timing detail stays in mechanism-analysis.json."""
     s = report["dataset_summary"]
-    L.append("**Dataset:** {} verified of {} rows ({} awaiting source/verification).".format(
-        s["verified_rows"], s["total_rows"], s["unverified_rows"]))
-    L.append("")
+    L = ["## Law comparison", ""]
     if s["integrity_problems"]:
-        L.append("## Integrity problems (fix before citing)")
-        for p in s["integrity_problems"]:
-            L.append("- {}".format(p))
-        L.append("")
-    if not report["structural_equivalences"] and not report["phase_timing"]:
-        L.append("_No verified comparative findings yet. Add citations and set "
-                 "`verified: true` on dataset rows, then re-run._")
+        L += ["**Fix before citing:**", ""]
+        L += ["- {}".format(p) for p in s["integrity_problems"]] + [""]
+    laws = report["laws"]
+    if not laws:
+        L.append("No verified laws yet.")
         return "\n".join(L)
-    if report["structural_equivalences"]:
-        L.append("## Documented structural equivalences")
-        L.append("_Same documented effect on legal identity, across jurisdictions._")
-        for f in report["structural_equivalences"]:
-            L.append("\n### Effect: `{}` ({})".format(
-                f["effect_on_legal_identity"], ", ".join(f["jurisdictions"])))
-            L.append(f["statement"])
-            for m in f["mechanisms"]:
-                L.append("- **{}** ({}) — {}".format(m["name"], m["jurisdiction"], m["id"]))
-                L.append("  - source: {}".format(m["citation"]))
-        L.append("")
-    if report["phase_timing"]:
-        L.append("## Phase timing across jurisdictions")
-        L.append("_Descriptive only — when comparable mechanisms took effect._")
-        for pt in report["phase_timing"]:
-            L.append("\n### {} — {}".format(pt["phase"], pt["phase_description"]))
-            L.append("{} jurisdictions · {}–{} (span {} yrs)".format(
-                pt["n_jurisdictions"], pt["earliest_year"], pt["latest_year"], pt["span_years"]))
-            for e in pt["entries"]:
-                L.append("- {} · {} · {}".format(e["year"], e["jurisdiction"], e["mechanism"]))
-                L.append("  - source: {}".format(e["citation"]))
-        L.append("")
-    L.append("---")
-    L.append("_{}_".format(report["disclaimer"]))
+    if report.get("comparison_note"):
+        L += [report["comparison_note"], ""]
+    L += ["| Law | Who can apply | What follows | Current text in force from |", "| --- | --- | --- | --- |"]
+    for m in laws:
+        where = m.get("place") or "-".join(x for x in (m["jurisdiction"], m.get("subnational")) if x)
+        L.append("| **{}**: {} | {} | {} | {} |".format(
+            where, m.get("short_name") or m["mechanism_name"],
+            m.get("who_can_apply") or "Not yet summarised",
+            m.get("what_follows") or "Not yet summarised", m["year_effective"]))
+    L += ["", "<details>", "<summary>Full citations</summary>", ""]
+    for m in laws:
+        L += ["**{}**".format(m["mechanism_name"]), "", m["citation"], ""]
+    L += ["</details>", ""]
+    if s["unverified_rows"]:
+        L += ["{} more awaiting a verified source.".format(s["unverified_rows"]), ""]
+    L.append("This compares documented legal effects. It makes no claim about intent or coordination.")
     return "\n".join(L)
 
 

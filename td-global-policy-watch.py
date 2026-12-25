@@ -35,6 +35,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -51,22 +52,25 @@ MECHANISM_REPORT_PATH = os.path.join(SCRIPT_DIR, "mechanism-analysis.md")
 # TIER 1 CONFIG — broad worldwide news signal
 # ---------------------------------------------------------------------------
 
+# (label shown in the digest, Google News query). Quote exact phrases: loose
+# words matched stray-animal and tax stories. The date limit is added in
+# fetch_news(); without it Google returns mostly old stories.
 TOPICS = [
-    "original birth certificate adoptee",
-    "sealed adoption records",
-    "forced adoption inquiry",
-    "forced adoption apology",
-    "forced adoption redress scheme",
-    "adoptee rights legislation",
-    "intercountry adoption suspended",
-    "intercountry adoption banned",
-    "adoption agency investigation fraud",
-    "birth parent registry law",
-    "closed adoption records reform",
-    "adoption records unsealed",
-    "child citizenship act adoptee deportation",
-    "foundling registry identity rights",
-    "adoptee original birth certificate bill",
+    ("Birth certificates", '"original birth certificate" adoptee'),
+    ("Adoption records", '"adoption records" (sealed OR closed OR unsealed OR access)'),
+    ("Forced adoption", '"forced adoption" (inquiry OR investigation OR archive OR survivors)'),
+    ("Forced adoption", '"forced adoption" (apology OR redress OR compensation)'),
+    ("Adoptee rights", "adoptee (rights OR law OR bill OR legislation)"),
+    ("Intercountry adoption", '"intercountry adoption" OR "international adoption" OR "overseas adoption"'),
+    ("Agency investigations", '"adoption agency" (fraud OR investigation OR lawsuit OR trafficking)'),
+    ("Birth parent records", '("birth parent" OR "birth mother") (registry OR records) adoption'),
+    ("Adoptee citizenship", "adoptee (citizenship OR deportation OR deported)"),
+    ("Korean adoption", 'Korean adoptee OR "Korean adoptees"'),
+    ("Child protection", '"child protection" (adoption OR Aboriginal OR Indigenous) (reforms OR bill OR review)'),
+    ("Mother and baby homes", '"mother and baby" (homes OR home) (redress OR records OR survivors)'),
+    ("Child trafficking", '(baby OR newborn) (trafficking OR "sold") adoption'),
+    ("Stolen Generations", '"stolen generations" (redress OR removal OR records)'),
+    ("Education and training", 'adoption (training OR curriculum OR guidelines) ("social workers" OR counsellors OR adoptees)'),
 ]
 
 # (hl, gl) pairs -- language/country codes Google News RSS expects.
@@ -80,18 +84,26 @@ JURISDICTIONS = [
     ("en-IE", "IE"),
 ]
 
-# Crude noise filters -- titles containing these are almost always false
-# positives from a broad news query (celebrity gossip, unrelated "adoption"
-# usage like pet/software adoption, etc). Extend as you see junk in digests.
+# A headline must match RELEVANT and must not match any NOISE_PATTERNS.
+# This is a headline check only: extend either list as gaps or junk show up.
+RELEVANT = re.compile(
+    r"\badopt(ee|ees|ion|ions|ed|ive|ing)\b|original birth certificate|"
+    r"\bbirth (mother|father|parent|famil)|mother.and.baby|\bTuam\b|Bessborough|Magdalene|"
+    r"stolen generations?|child(ren)?('s)? (protection|safety|removal)|child removals|"
+    r"separate\w* children|children from their famil|child laws|"
+    r"stolen (bab|child)|(baby|babies|child|children|newborn)[- ](sell|sold|traffick)|"
+    r"(sell|traffick)\w* (a |of |indian )*(bab|child|newborn)|Missionaries of Charity",
+    re.IGNORECASE,
+)
 NOISE_PATTERNS = [
-    r"\bpet adoption\b",
-    r"\bdog adoption\b",
-    r"\bcat adoption\b",
-    r"\badopts? (a |the )?(cloud|framework|standard|policy)\b",
+    r"\b(pets?|dogs?|cats?|pups?|puppy|puppies|kittens?|chihuahuas?|animals?|turtles?)\b",
+    r"\b(AI|cloud|tech|technology|software|EV|crypto|digital) adoption\b",
+    r"\badopted (decision|budget|plan|resolution)\b",
+    r"\bobituary\b",
     r"\bMiley Cyrus\b",
 ]
 
-MAX_ITEMS_PER_QUERY = 15  # keep it bounded per query
+MAX_ITEMS_PER_QUERY = 40  # keep it bounded per query
 RECENCY_WINDOW_DAYS = 14  # only alert on items published within this window
 MAX_ISSUE_BODY_CHARS = 60000  # stay safely under GitHub's 65536 limit
 
@@ -147,23 +159,41 @@ def is_noise(title: str) -> bool:
     return any(re.search(p, title, re.IGNORECASE) for p in NOISE_PATTERNS)
 
 
-def fetch_news(topic: str, hl: str, gl: str) -> list:
+def split_title(title: str, source: str) -> str:
+    """Google appends ' - Outlet' to every headline; the outlet has its own column."""
+    suffix = f" - {source}"
+    return title[: -len(suffix)].strip() if source and title.endswith(suffix) else title
+
+
+def title_key(title: str) -> str:
+    """Same story, different link: compare headlines without case or punctuation."""
+    return re.sub(r"[^\w]+", " ", title.lower()).strip()
+
+
+def fetch_news(label: str, query: str, hl: str, gl: str):
+    """Returns a list of relevant items, or None if the search itself failed."""
     lang = hl.split("-")[0]
-    q = urllib.parse.quote(topic)
+    q = urllib.parse.quote(f"{query} when:{RECENCY_WINDOW_DAYS}d")
     url = f"https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={gl}:{lang}"
     req = Request(url, headers={"User-Agent": "Mozilla/5.0 (TD-Global-Policy-Watch/1.0)"})
-    try:
-        with urlopen(req, timeout=30) as resp:
-            xml_text = resp.read().decode("utf-8", errors="replace")
-    except Exception as e:
-        log(f"  ERROR fetching '{topic}' [{gl}]: {e}")
-        return []
+    xml_text = None
+    for attempt in (1, 2):
+        try:
+            with urlopen(req, timeout=30) as resp:
+                xml_text = resp.read().decode("utf-8", errors="replace")
+            break
+        except Exception as e:
+            log(f"  ERROR fetching '{query}' [{gl}], attempt {attempt}: {e}")
+            if attempt == 1:
+                time.sleep(3)
+    if xml_text is None:
+        return None
 
     try:
         root = ET.fromstring(xml_text)
     except ET.ParseError as e:
-        log(f"  ERROR parsing '{topic}' [{gl}]: {e}")
-        return []
+        log(f"  ERROR parsing '{query}' [{gl}]: {e}")
+        return None
 
     items = []
     for item in root.findall(".//item")[:MAX_ITEMS_PER_QUERY]:
@@ -172,44 +202,52 @@ def fetch_news(topic: str, hl: str, gl: str) -> list:
         pub_date = (item.find("pubDate").text or "").strip()
         source_el = item.find("source")
         source = source_el.text.strip() if source_el is not None and source_el.text else ""
-        if is_noise(title):
+        title = split_title(title, source)
+        if is_noise(title) or not RELEVANT.search(title):
             continue
         items.append({
             "title": title,
             "link": link,
             "pub_date": pub_date,
             "source": source,
-            "topic": topic,
+            "topic": label,
             "jurisdiction": gl,
         })
     return items
 
 
-def run_news_scan(seen: dict) -> list:
-    """Returns list of NEW and RECENT items not seen in a prior run.
-    All fetched items are recorded as seen regardless of age, so stale
-    backlog items (which can resurface in RSS ordering) never re-trigger
-    an alert later -- but only recent items are surfaced as alertable now.
+def run_news_scan(seen: dict):
+    """Returns (new and recent items, number of searches that failed).
+    Every relevant item is recorded as seen regardless of age, so a stale
+    story resurfacing in the feed never triggers an alert later. The same
+    headline found through another edition or link counts once.
     """
-    new_items = []
-    for topic in TOPICS:
+    new_items, failed = [], 0
+    seen_titles = {title_key(v["title"]) for v in seen.values()}
+    # Entries saved before December 2026 kept the outlet on the end of the title.
+    seen_titles |= {title_key(v["title"].rsplit(" - ", 1)[0]) for v in seen.values()}
+    for label, query in TOPICS:
         for hl, gl in JURISDICTIONS:
-            items = fetch_news(topic, hl, gl)
+            items = fetch_news(label, query, hl, gl)
+            if items is None:
+                failed += 1
+                continue
             for it in items:
-                key = it["link"]
-                if key in seen:
+                link, key = it["link"], title_key(it["title"])
+                if link in seen:
                     continue
-                seen[key] = {
+                duplicate = key in seen_titles
+                seen_titles.add(key)
+                seen[link] = {
                     "title": it["title"],
                     "first_seen": datetime.now(timezone.utc).isoformat(),
-                    "topic": topic,
+                    "topic": label,
                     "jurisdiction": gl,
                     "pub_date": it["pub_date"],
                 }
-                if is_recent(it["pub_date"]):
+                if not duplicate and is_recent(it["pub_date"]):
                     new_items.append(it)
-                # else: recorded as seen, but not surfaced -- backlog, not signal
-    return new_items
+    return new_items, failed
 
 
 # ---------------------------------------------------------------------------
@@ -233,11 +271,11 @@ def fetch_ca_bill_status(bill_id: str) -> dict:
     return {"latest_date": latest_date, "latest_action": latest_action, "source_url": url}
 
 
-def run_bill_checks() -> list:
-    """Returns list of change events across all configured tracked bills."""
+def run_bill_checks():
+    """Returns (change events, labels of bills whose status could not be read)."""
     config = load_json(BILLS_CONFIG_PATH, {"bills": []})
     state = load_json(BILLS_STATE_PATH, {})
-    changes = []
+    changes, unchecked = [], []
     for entry in config.get("bills", []):
         bill_id, label, jurisdiction = entry["bill_id"], entry["label"], entry.get("jurisdiction", "US-CA")
         try:
@@ -248,6 +286,11 @@ def run_bill_checks() -> list:
                 continue
         except Exception as e:
             log(f"  ERROR checking {label}: {e}")
+            unchecked.append(label)
+            continue
+        if not current.get("latest_action"):
+            log(f"  ERROR reading {label}: page layout not recognised")
+            unchecked.append(label)
             continue
 
         previous = state.get(bill_id)
@@ -262,7 +305,7 @@ def run_bill_checks() -> list:
                 })
             state[bill_id] = current
     save_json(BILLS_STATE_PATH, state)
-    return changes
+    return changes, unchecked
 
 
 # ---------------------------------------------------------------------------
@@ -270,64 +313,68 @@ def run_bill_checks() -> list:
 # ---------------------------------------------------------------------------
 
 def build_mechanism_section() -> str:
-    """Fold in the AALS v2.0 mechanism analyzer's report, if one was generated
-    this run (mechanism-analysis.md, produced by policy_evolution_analyzer.py
-    as a separate step earlier in the workflow). Returns "" if the file isn't
-    present -- e.g. when running this script locally/standalone without also
-    running the analyzer, or before the workflow step that generates it.
-    This section is purely informational: it never affects has_content /
-    whether an issue is opened. It only rides along on days an issue already
-    fires for news or bill reasons, and is always written to latest-digest.md
-    regardless, so it's visible any time by reading that file."""
+    """Fold in the law comparison, if policy_evolution_analyzer.py produced one
+    earlier in this run. Purely informational: it never decides whether an
+    issue is opened. Returns "" if the file isn't there."""
     if not os.path.exists(MECHANISM_REPORT_PATH):
         return ""
     with open(MECHANISM_REPORT_PATH) as f:
         report = f.read().strip()
-    if not report:
-        return ""
-    return (
-        "\n---\n\n"
-        "## AALS v2.0 — mechanism analyzer status\n"
-        "_Separate subsystem: citation-gated comparative analysis of adoption "
-        "record-access mechanisms. Regenerated fresh each run from "
-        "`state/mechanism-dataset.json`; makes no claim about intent or "
-        "coordination. Full methodology in README.md._\n\n"
-        + report
-        + "\n"
-    )
+    return f"\n{report}\n" if report else ""
 
 
-def build_digest(new_news_items: list, bill_changes: list) -> str:
-    ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    lines = [f"# TD Global Policy Watch — {ts}", ""]
+def md_cell(text: str) -> str:
+    """Make feed text safe inside a Markdown table cell or link label."""
+    text = re.sub(r"\s+", " ", text or "").replace("\\", "\\\\")
+    text = text.replace("<", "&lt;").replace(">", "&gt;").replace("@", "&#64;")
+    return re.sub(r"([|\[\]*_`])", r"\\\1", text)
 
+
+def plural(n: int, word: str) -> str:
+    return f"{n} {word}" if n == 1 else f"{n} {word}s"
+
+
+def build_digest(new_news_items: list, bill_changes: list, failed: int = 0, unchecked: list = ()) -> str:
+    now = datetime.now(timezone.utc)
+    leads = f"{plural(len(new_news_items), 'new lead')} to check" if new_news_items else "No new leads this run"
     if bill_changes:
-        lines.append("## Tracked bill status changes (verified, official source)")
-        for c in bill_changes:
-            lines.append(f"- **{c['label']}**")
-            lines.append(f"  - was: {c['was']}")
-            lines.append(f"  - now: {c['now']}")
-            lines.append(f"  - source: {c['source_url']}")
-        lines.append("")
+        bills = f"{plural(len(bill_changes), 'change')} to tracked bills"
+    elif unchecked:
+        bills = "Tracked bills could not be checked this run"
+    else:
+        bills = "No change to tracked bills"
+    lines = [
+        "# Policy digest", "",
+        f"{now.day} {now:%B %Y, %H:%M} UTC · Unverified news leads", "",
+        f"**{leads}. {bills}.**", "",
+    ]
+    if failed:
+        total = len(TOPICS) * len(JURISDICTIONS)
+        lines += [f"{failed} of {total} news searches failed this run, so leads may be missing.", ""]
 
     if new_news_items:
-        lines.append(f"## New worldwide signal items ({len(new_news_items)})")
-        lines.append("_Unverified news signal — check each before citing in an episode._")
-        by_jurisdiction = {}
-        for it in new_news_items:
-            by_jurisdiction.setdefault(it["jurisdiction"], []).append(it)
-        for gl, items in sorted(by_jurisdiction.items()):
-            lines.append(f"\n### {gl}")
-            for it in items:
-                lines.append(f"- [{it['title']}]({it['link']}) — {it['source']} ({it['pub_date']}) — topic: _{it['topic']}_")
+        lines += ["## News leads", "", "Check each one at its source before citing it.", "",
+                  "| Headline | Source | Published | Topic |", "| --- | --- | --- | --- |"]
+        for it in sorted(new_news_items, key=lambda i: parse_pub_date(i["pub_date"]), reverse=True):
+            d = parse_pub_date(it["pub_date"])
+            lines.append(f"| [{md_cell(it['title'])}]({it['link']}) | {md_cell(it['source'])} "
+                         f"| {d.day} {d:%b} | {it['topic']} |")
         lines.append("")
+    else:
+        repo = os.environ.get("GITHUB_REPOSITORY", "sbouel72/td-policy-watch")
+        lines += [f"Earlier leads are in the [past digests](https://github.com/{repo}/issues?q=is%3Aissue).", ""]
 
-    if not bill_changes and not new_news_items:
-        lines.append("No new items this run.")
-
-    digest = "\n".join(lines)
-    digest += build_mechanism_section()
-    return digest
+    lines += ["## Tracked bills", ""]
+    for c in bill_changes:
+        lines += [f"**{c['label']}** has changed.", "", f"- Was: {c['was']}", f"- Now: {c['now']}", ""]
+    state = load_json(BILLS_STATE_PATH, {})
+    for b in load_json(BILLS_CONFIG_PATH, {"bills": []}).get("bills", []):
+        cur = state.get(b["bill_id"])
+        if cur:
+            stale = "Not checked this run. Last known status: " if b["label"] in unchecked else ""
+            lines += [f"**{b['label']}:** {stale}{cur.get('latest_action')} ({cur.get('latest_date')}). "
+                      f"[Official status]({cur.get('source_url')})", ""]
+    return "\n".join(lines) + build_mechanism_section()
 
 
 def maybe_open_github_issue(digest: str, has_content: bool):
@@ -380,14 +427,14 @@ def main():
 
     log("Tier 1: worldwide news signal scan...")
     seen = load_json(STATE_PATH, {})
-    new_news_items = run_news_scan(seen)
-    log(f"  {len(new_news_items)} new item(s) found.")
+    new_news_items, failed = run_news_scan(seen)
+    log(f"  {len(new_news_items)} new item(s) found, {failed} search(es) failed.")
 
     log("Tier 2: tracked bill status checks...")
-    bill_changes = run_bill_checks()
+    bill_changes, unchecked = run_bill_checks()
     log(f"  {len(bill_changes)} bill change(s) found.")
 
-    digest = build_digest(new_news_items, bill_changes)
+    digest = build_digest(new_news_items, bill_changes, failed, unchecked)
     with open(DIGEST_PATH, "w") as f:
         f.write(digest)
     log(f"Digest written to {DIGEST_PATH}")
