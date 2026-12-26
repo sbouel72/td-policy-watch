@@ -1,16 +1,10 @@
 # Policy digest
 
-26 December 2026, 04:32 UTC · Unverified news leads
+26 December 2026, 12:24 UTC · Unverified news leads
 
-**1 new lead to check. Tracked bills could not be checked this run.**
+**No new leads this run. Tracked bills could not be checked this run.**
 
-## News leads
-
-Check each one at its source before citing it.
-
-| Headline | Source | Published | Topic |
-| --- | --- | --- | --- |
-| [Bihar cites ‘unhappy’ children to take over adoption units, Patna High Court halts move](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDBXc19fN18xWHBBOHlZRWxxQndPUmhLMkN1ZHR0bVBqcWtkdTZoUnZjbmRUakJPUzZLbEFoRVVyUU40a1YwV0g4LURfR0pMWkxpQnlEbHhwUVJwb2I1LWVoV19icnRUOEtMQjZJcXZLcWwteXB6bUhQN2N5cUVIanRNV0tDOFh6TVFaTGNSLWlBbjJjLWJjRjdHRmtkM0lUOEkwNjBkcGxfTXhWYm9YTldPckVKejl2WVhnNdIBwwFBVV95cUxPNWllWklnTnRWc2hhQ19LSy1fRU43eGxVekNQS2Fkb3ZyWkpncnNoM2RzV3Q1S2RIYU9ydHVUREtlZHF5eURiODFjTDI5dFh0T1h0QkVBenpuTjFBYkRBUkhsLW5CcnVReGc4cWxQVkVsTW5oelJOZ3E5bG9EdEkxT3NldkJ6WF9FNWFFUUk1eFhoWUcwbjgwd2dlelpqWFBpSE1IWUplei15ZVVVUGdZeDNfRXRISVJRRHZ2YUZKdWU5djA?oc=5) | The Indian Express | 22 Dec | Agency investigations |
+Earlier leads are in the [past digests](https://github.com/sbouel72/td-policy-watch/issues?q=is%3Aissue).
 
 ## Tracked bills
 
