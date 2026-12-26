@@ -1,10 +1,16 @@
 # Policy digest
 
-26 December 2026, 12:24 UTC · Unverified news leads
+26 December 2026, 21:22 UTC · Unverified news leads
 
-**No new leads this run. Tracked bills could not be checked this run.**
+**1 new lead to check. Tracked bills could not be checked this run.**
 
-Earlier leads are in the [past digests](https://github.com/sbouel72/td-policy-watch/issues?q=is%3Aissue).
+## News leads
+
+Check each one at its source before citing it.
+
+| Headline | Source | Published | Topic |
+| --- | --- | --- | --- |
+| [Warnings of rushed decisions, swamped courts amid NT child protection surge](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSVh4OVRxbEJUaE94MG9zRkVfbk9KcnZYNHBiSlF1YVZHM3BqenlqM3NSSnM0REkzSFpHMkZlWW1wc0wtNjZwamI2M3lKOFJXeVYxalNGV1RFSF8wTGJrOGZhdU5MekNOeXVHZExDR19va0FBWk9SOVRxVWtDXzF0bDZNT2R2THo1T3ZweEczVzNXeTZ6M29xNEN6YVE5M2QwY1NsaU1B?oc=5) | ABC News & Headlines – Australian Broadcasting Corporation | 17 Dec | Child protection |
 
 ## Tracked bills
 
