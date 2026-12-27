@@ -1,8 +1,8 @@
 # Policy digest
 
-27 December 2026, 12:39 UTC · Unverified news leads
+27 December 2026, 21:52 UTC · Unverified news leads
 
-**2 new leads to check. Tracked bills could not be checked this run.**
+**1 new lead to check. Tracked bills could not be checked this run.**
 
 ## News leads
 
@@ -10,8 +10,7 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [Attempt to Sell Newborn Baby Foiled in Telangana’s Medak; Four Detained](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWFfMXB2N2dkSlFDYUc3TnZXek9UUVhFbzRFSTN3YlNRcXp3MmZEQnZXRklOTjJnU0czTEFieFJJOGdLVjVFRmVjME1DOVlWMnotUVh5U2RneGMxVS1aWmpkcmZNWnlmNnU2aXdsNFBZT1g5TUFfTEFpV3UtNE1Ga1FIcUYtNHNtQ1NJOTFRdk9YRDZ3cEIzai1R?oc=5) | Munsif News 24x7 | 27 Dec | Child trafficking |
-| [Amravati collector clears adoption of 10 kids in a day](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZFNVNGU1aXNQbkplSHRjSVFzcFJodXVBaGZTZ01hVXQ2X1pLTGNET3lxQXhtOXFhbEl1dDNqRllDYlBMMFFvcUt2Y3ozUDNNY0xsOG0yczU4Z1RVVVFwcEhtS3RkWUhzT05uQUxyaDl1c0tkc09aNjFJZzdBeGk2MG11WmxxeUFkN1ZvY3lkUkpQcDFYRnhPemVyMnB5dmlRMUdPc2l2ODM2MFZKZTZpTWhnYjJOYTIzRF85dmQ0d21rV0lrSm9N0gHMAUFVX3lxTFBlYlJyT0ZMVjc4Z3FNZ2dlclNWb2I0LTBlZ2VwdG5WNmZnTEcxMXNfOTVmVWlQWVdmLS1JTVJyODFpVG5lNmlURG5vZ0w4eDBBX284ejBZRVRTei1UMzdkTU8yakFUUmdZVnh5VXBUeHg4UlM0OUx5WmNYOVdaU2FKQS1qRUl3MUliU2UxSHo1b2xUSHdoSDFieVd6QUEybEt5ejlwYXNZdzF5NXR4a0JKMGNvcHdkckZJXy10VDFqajV0aHdaVi1WaUJ3TQ?oc=5) | The Times of India | 26 Dec | Child protection |
+| [The hunt for true identity: How Missionaries of Charity run by Mother Teresa trafficked Suresh from India to Belgium](https://news.google.com/rss/articles/CBMirwJBVV95cUxPMXZnZzEtLWpnZk5QaldGWUF5WUFCOXFBbmxqd0kzQy05WUVKOUxDeVk1V3FUZENPVl94NDQ1cEpVX0NNRVd3Y2NLMXFfYlgwTjljNjV6Rms1dXhWbU9iLVRVbDhucl9wRnB4WlpMUXJOQjlKWXV2amtoZnNQbUtwYlhrb09UNFM0bDZEMFlXRDVjYm9qUmFGMEVFelFxU1k5UFl6ei16YWF4TEZKNVYyTmR4dnZWLUlWMUM3RzZPaWZFQWd5LVA3MDlEMnFVTHNLbW1pNUVfOGVJamF2QlZJQXBxRlRjOE9UY3J6NGhTcWNrUFcxUG5FOTlGOU9QTHl5dzVxRHNlYzFmRUs3YVpYWjBXa2Q1UGtQVTdoVnk1SDFoVnZYZmtaYl8ta1pLS1k?oc=5) | Dailyhunt | 27 Dec | Education and training |
 
 ## Tracked bills
 
