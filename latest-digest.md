@@ -1,8 +1,8 @@
 # Policy digest
 
-28 December 2026, 04:43 UTC · Unverified news leads
+28 December 2026, 15:32 UTC · Unverified news leads
 
-**1 new lead to check. Tracked bills could not be checked this run.**
+**3 new leads to check. Tracked bills could not be checked this run.**
 
 ## News leads
 
@@ -10,7 +10,9 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [Malaysia is lowering its adoption age limit from 21 to 18: What prospective parents need to know](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUW05WG1Ld2JBRGxJUDlvNVNNOU5XQ2V4aWQtQ3lsZFgxY3FvTHNLYXR5TGVQQXBIQ0lfWEs2S2lUdUVUalEzejRoeDZqNlA1Q2tYVlhxZnNTSlhvNEdPN1BZNEU2Qm9sUlJuaGJ6STNxMEZMTUx2WEVYSEJuU0VVUEhNcmpvenhLR3NqVFViQWo4YTVKU3dJRXUxalF3Q1hHZ2V6YVlidEppSXNxVlpZa3FUakZZcTZqYjhTd2ZkaDNWTm15Xy1NaEdyWEN6Q2theFR3Q1FySkpudkRMeUhMME8zOGlrN2xG0gHuAUFVX3lxTFBnWEFhNE05RW5nVHFqSHdoWkFMYlgxUzktclN6Y05qYXd2U0tGM1M4RFMtWDU2b0pZZkFWVnNkS0F2OURtTlVDeFRoQlZZVmVvRjY1aHNna2JITF8zeTV5OF9vaXRfNXA4dHdwS0VVUENpZ3ZvcVdNaFFkSVY5VjA5Wm1ncDBpbTMxMTBvcmJXbFdJeE94V0VIQ1oyek5FTlNLRmU2MUYtSXk3LS1sZmpYXzlhRlljRG9NNWQxUVZPSlY5RmJVRGllWEI2SXdJSEFjNGkwZ1hDUno4di1RUUlqYkotYU9NaHlIcS1zcUE?oc=5) | Malay Mail | 28 Dec | Adoptee citizenship |
+| [India’s Stolen Babies (Part 4): How Mother Teresa’s Missionaries Of Charity Left An Indian Adoptee Without His Identity For 48 Years](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYTlQdUViVjlWOHNTeFA4ZUQ5TzM3TnNZdHZtajdtZERiZG1sMV95UkZnNDVuUzJocjJOcERwQmFqTTVhOHdqOEdRc2Z2aVZ4TjQ4XzRQNVMtZ1BSUTdDUHJqSXJaaWJkVkNFVzF4Wm1OcG5lTjF3TzRBNkthU1JVTTZNcTlXWXJwOVhWcGJaSlFPeW41Y1NFQjY3dXh1aFdXcDRCQ2F3a3plLUF6RVNaU0F6TTNycFhnSWNJblkwTzQ2aF9aNUFqakl5TVZEYW9OaE1WMU9KbEUtMkYxZU1xNkVNRjFZUHVhM1E?oc=5) | TheCommuneMag | 28 Dec | Adoptee rights |
+| [Kenya plans digital platform for marriage, divorce and adoption services](https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUktSXNOVDVMUUh2UWRRX095XzlkeUVKM2pBOURwZ1lFVWVFVmhEa1pYRUxMRmlGd1NralA5d2VFaW13MWtUaG9RLUhFTUtsN3A5X2l5dGMyNnVmWXNkRUlLZEhHeUZ2MkVNLUZpOF9sc1pWRkMtNk1UVHRRbU8zV1JtS01Vc1U?oc=5) | 5050 Markets | 20 Dec | Adoption records |
+| [Turkish deputy governor overseeing child protection to stand trial for allegedly beating 4 boys](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUVuLUNCMXIxZkhpU1huUS1FT21LTldNQUNfRDB1ek5ha19Ia2xMMXRSNm05eHVIbmI3RVl0S05OcVpmMFFoWVJ0bUpmQVNMUDd6QjlveXM1b3pabkdYX3pheTMyMFBnOVE5Qnh4LTJCaUFOYnZkcll5SlpfQmIxeFFCcExkZEJkamEtRExITDk1Q3lIdlRYdXBlVjFlRjRQck9HWlZtMUQtZHJ3dTZQM0RJQm1RWmUtbHBlVA?oc=5) | Stockholm Center for Freedom | 18 Dec | Child protection |
 
 ## Tracked bills
 
