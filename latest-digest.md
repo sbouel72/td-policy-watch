@@ -1,6 +1,6 @@
 # Policy digest
 
-27 December 2026, 21:52 UTC · Unverified news leads
+28 December 2026, 04:43 UTC · Unverified news leads
 
 **1 new lead to check. Tracked bills could not be checked this run.**
 
@@ -10,7 +10,7 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [The hunt for true identity: How Missionaries of Charity run by Mother Teresa trafficked Suresh from India to Belgium](https://news.google.com/rss/articles/CBMirwJBVV95cUxPMXZnZzEtLWpnZk5QaldGWUF5WUFCOXFBbmxqd0kzQy05WUVKOUxDeVk1V3FUZENPVl94NDQ1cEpVX0NNRVd3Y2NLMXFfYlgwTjljNjV6Rms1dXhWbU9iLVRVbDhucl9wRnB4WlpMUXJOQjlKWXV2amtoZnNQbUtwYlhrb09UNFM0bDZEMFlXRDVjYm9qUmFGMEVFelFxU1k5UFl6ei16YWF4TEZKNVYyTmR4dnZWLUlWMUM3RzZPaWZFQWd5LVA3MDlEMnFVTHNLbW1pNUVfOGVJamF2QlZJQXBxRlRjOE9UY3J6NGhTcWNrUFcxUG5FOTlGOU9QTHl5dzVxRHNlYzFmRUs3YVpYWjBXa2Q1UGtQVTdoVnk1SDFoVnZYZmtaYl8ta1pLS1k?oc=5) | Dailyhunt | 27 Dec | Education and training |
+| [Malaysia is lowering its adoption age limit from 21 to 18: What prospective parents need to know](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUW05WG1Ld2JBRGxJUDlvNVNNOU5XQ2V4aWQtQ3lsZFgxY3FvTHNLYXR5TGVQQXBIQ0lfWEs2S2lUdUVUalEzejRoeDZqNlA1Q2tYVlhxZnNTSlhvNEdPN1BZNEU2Qm9sUlJuaGJ6STNxMEZMTUx2WEVYSEJuU0VVUEhNcmpvenhLR3NqVFViQWo4YTVKU3dJRXUxalF3Q1hHZ2V6YVlidEppSXNxVlpZa3FUakZZcTZqYjhTd2ZkaDNWTm15Xy1NaEdyWEN6Q2theFR3Q1FySkpudkRMeUhMME8zOGlrN2xG0gHuAUFVX3lxTFBnWEFhNE05RW5nVHFqSHdoWkFMYlgxUzktclN6Y05qYXd2U0tGM1M4RFMtWDU2b0pZZkFWVnNkS0F2OURtTlVDeFRoQlZZVmVvRjY1aHNna2JITF8zeTV5OF9vaXRfNXA4dHdwS0VVUENpZ3ZvcVdNaFFkSVY5VjA5Wm1ncDBpbTMxMTBvcmJXbFdJeE94V0VIQ1oyek5FTlNLRmU2MUYtSXk3LS1sZmpYXzlhRlljRG9NNWQxUVZPSlY5RmJVRGllWEI2SXdJSEFjNGkwZ1hDUno4di1RUUlqYkotYU9NaHlIcS1zcUE?oc=5) | Malay Mail | 28 Dec | Adoptee citizenship |
 
 ## Tracked bills
 
