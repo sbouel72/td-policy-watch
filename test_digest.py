@@ -64,6 +64,19 @@ def test_digest_layout():
     assert "Not checked this run. Last known status" in d
 
 
+
+def test_closed_bill_is_not_fetched():
+    real, save = W.fetch_ca_bill_status, W.save_json
+    def boom(_):
+        raise AssertionError("closed bill was fetched")
+    W.fetch_ca_bill_status, W.save_json = boom, lambda *a: None
+    try:
+        assert W.run_bill_checks() == ([], [])
+    finally:
+        W.fetch_ca_bill_status, W.save_json = real, save
+    assert "Died on 30 November 2026" in W.build_digest([], [])
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:

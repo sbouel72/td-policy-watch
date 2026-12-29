@@ -278,6 +278,8 @@ def run_bill_checks():
     changes, unchecked = [], []
     for entry in config.get("bills", []):
         bill_id, label, jurisdiction = entry["bill_id"], entry["label"], entry.get("jurisdiction", "US-CA")
+        if entry.get("closed"):
+            continue  # finished bill: bills-state.json holds its final status
         try:
             if jurisdiction.startswith("US-"):
                 current = fetch_ca_bill_status(bill_id)  # currently: CA-pattern leginfo sites
