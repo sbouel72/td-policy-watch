@@ -1,6 +1,6 @@
 # Policy digest
 
-28 December 2026, 15:32 UTC · Unverified news leads
+29 December 2026, 01:28 UTC · Unverified news leads
 
 **3 new leads to check. Tracked bills could not be checked this run.**
 
@@ -10,9 +10,9 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [India’s Stolen Babies (Part 4): How Mother Teresa’s Missionaries Of Charity Left An Indian Adoptee Without His Identity For 48 Years](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYTlQdUViVjlWOHNTeFA4ZUQ5TzM3TnNZdHZtajdtZERiZG1sMV95UkZnNDVuUzJocjJOcERwQmFqTTVhOHdqOEdRc2Z2aVZ4TjQ4XzRQNVMtZ1BSUTdDUHJqSXJaaWJkVkNFVzF4Wm1OcG5lTjF3TzRBNkthU1JVTTZNcTlXWXJwOVhWcGJaSlFPeW41Y1NFQjY3dXh1aFdXcDRCQ2F3a3plLUF6RVNaU0F6TTNycFhnSWNJblkwTzQ2aF9aNUFqakl5TVZEYW9OaE1WMU9KbEUtMkYxZU1xNkVNRjFZUHVhM1E?oc=5) | TheCommuneMag | 28 Dec | Adoptee rights |
-| [Kenya plans digital platform for marriage, divorce and adoption services](https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUktSXNOVDVMUUh2UWRRX095XzlkeUVKM2pBOURwZ1lFVWVFVmhEa1pYRUxMRmlGd1NralA5d2VFaW13MWtUaG9RLUhFTUtsN3A5X2l5dGMyNnVmWXNkRUlLZEhHeUZ2MkVNLUZpOF9sc1pWRkMtNk1UVHRRbU8zV1JtS01Vc1U?oc=5) | 5050 Markets | 20 Dec | Adoption records |
-| [Turkish deputy governor overseeing child protection to stand trial for allegedly beating 4 boys](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUVuLUNCMXIxZkhpU1huUS1FT21LTldNQUNfRDB1ek5ha19Ia2xMMXRSNm05eHVIbmI3RVl0S05OcVpmMFFoWVJ0bUpmQVNMUDd6QjlveXM1b3pabkdYX3pheTMyMFBnOVE5Qnh4LTJCaUFOYnZkcll5SlpfQmIxeFFCcExkZEJkamEtRExITDk1Q3lIdlRYdXBlVjFlRjRQck9HWlZtMUQtZHJ3dTZQM0RJQm1RWmUtbHBlVA?oc=5) | Stockholm Center for Freedom | 18 Dec | Child protection |
+| [Angie's adoption story: 'I’m the most blessed girl in the whole world'](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wVDd3TWZKd3ZEMXI1TmlZVjVNZWNZcDBpcWNURGNSbVRrOFlNX0YxTXM2S2ZNZUlSSC0wcTJQcGlRYll6VHdyTDBieXZzb2M4UVR0MWQzdVZpRXBXM19EUHk5VzhJUHZ0RDlRX3plNzNISzBZanA1V1pB?oc=5) | Live Action | 28 Dec | Child trafficking |
+| [Five national plans on violence and child safety due by mid-2027](https://news.google.com/rss/articles/CBMic0FVX3lxTE9PZ0UyZUdocFUxR0NxaDAxVEVyZHdPWEtGcHEtdFI2U1JuQVBxUWY2UUxwbVJOc1JfYmtxSkRhbF96VmoxN3B6OU9rN3ctSVhhMHdHdE5iMV9DbWl0dVFyakZrOHktRTVZT0ZiOWpGVzlNZTg?oc=5) | NewsCop | 25 Dec | Child protection |
+| [Draft child protection Bill shifts onus of registration from states to care institutions \| India News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRUFZRjg3c19manJ2VEdKTThwRWh2LWsxSkFQVFoxMkMyQkFIcVVxcWxmdzV6WEdUYzRLM3g1U1p2RnZGMEN1NlNTU3BhYS1vbFFsdG10TGc2M0hMaFV2YmRSMURnWUlGVjVtWkp6SldCZGpFc2lkUDNNSFVsSm1xQ1lfRGw2WGpMVy11dzdHMFlWQmNIMTFnTUpUZTZzY0J4Q0M2NFZZbXFmbkhpbE81dDdQcjBQdlFHQWZhbDU2T19zMkFyd2lrRUYwZWhsV2hsX2ZtakYwUklmTGIwX3EtVDQ5SE1WQdIB6wFBVV95cUxQREl6VUdvek9jNkx2ZUgwd3VuUkJzaFg0ai1ZUFhxN08tQWZNNHBqTW93YnZSdzZzcl9yMGh0UzY0X3o1ZXU4R29OY2oyMjVqYkRndzlObUhpcHRCUm9oTXhPb2twZDRJeDRCYV9FSVFjeXNzVTJOVVRvMjZwdkNsRlhEcG9vT0pzanJMelFKMmc4MWs0MFhCZ1RLMllSVzN2N3lYYlVDd21GTFFVWmtfSXJSbFgyVnZfWk4yVkIzSjhiV0tlOWExNnU0d3FubkZnMG5iUG5VV3Fwa3FVeUUxaDFSLVRuaGtMcjR3?oc=5) | Hindustan Times | 15 Dec | Child protection |
 
 ## Tracked bills
 
