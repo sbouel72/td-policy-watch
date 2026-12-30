@@ -103,6 +103,16 @@ NOISE_PATTERNS = [
     r"\bMiley Cyrus\b",
 ]
 
+# "Adopted" usually means "passed" or "took up" in news headlines. It counts
+# only when the headline also mentions a person; otherwise it is removed before
+# the RELEVANT check, so any other adoption term still keeps the headline.
+PEOPLE = re.compile(
+    r"\b(child(ren)?|kids?|boys?|girls?|bab(y|ies)|infants?|newborns?|sons?|daughters?|"
+    r"siblings?|twins|orphans?|parents?|mothers?|fathers?|mum|mom|famil(y|ies)|foster|"
+    r"man|men|woman|women)\b",
+    re.IGNORECASE,
+)
+
 MAX_ITEMS_PER_QUERY = 40  # keep it bounded per query
 RECENCY_WINDOW_DAYS = 14  # only alert on items published within this window
 MAX_ISSUE_BODY_CHARS = 60000  # stay safely under GitHub's 65536 limit
@@ -159,6 +169,11 @@ def is_noise(title: str) -> bool:
     return any(re.search(p, title, re.IGNORECASE) for p in NOISE_PATTERNS)
 
 
+def is_relevant(title: str) -> bool:
+    text = title if PEOPLE.search(title) else re.sub(r"\badopted\b", " ", title, flags=re.IGNORECASE)
+    return bool(RELEVANT.search(text)) and not is_noise(title)
+
+
 def split_title(title: str, source: str) -> str:
     """Google appends ' - Outlet' to every headline; the outlet has its own column."""
     suffix = f" - {source}"
@@ -203,7 +218,7 @@ def fetch_news(label: str, query: str, hl: str, gl: str):
         source_el = item.find("source")
         source = source_el.text.strip() if source_el is not None and source_el.text else ""
         title = split_title(title, source)
-        if is_noise(title) or not RELEVANT.search(title):
+        if not is_relevant(title):
             continue
         items.append({
             "title": title,

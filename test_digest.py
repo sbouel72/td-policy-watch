@@ -14,7 +14,7 @@ NOW = format_datetime(datetime.now(timezone.utc))
 
 
 def kept(t):
-    return bool(W.RELEVANT.search(t)) and not W.is_noise(t)
+    return W.is_relevant(t)
 
 
 def item(title, link):
@@ -38,6 +38,23 @@ def test_drops_off_topic_headlines():
               "Ukraine makes record EU progress but anti-corruption reforms still lag",
               "Playful Pennellville Kittens Ready for Adoption Near You"):
         assert not kept(t), t
+
+
+def test_drops_adopted_meaning_passed():
+    for t in ("The Senate adopted the bill extending the cap on food markups until 2027",
+              "EU Pharmaceutical Package Adopted: What The Final Texts Mean For Companies",
+              "The Chamber of Deputies adopted a law allowing citizenship applicants to challenge delays",
+              "Confirmation hearing report adopted for culture minister nominee",
+              "10 states have adopted plug-in solar \u2013 New York just said no",
+              "What changes now that the European parliament has adopted PSD3?"):
+        assert not kept(t), t
+
+
+def test_keeps_adoption_laws_that_passed():
+    for t in ("Adoption records bill adopted by the Senate",
+              "Parliament adopted a law giving adoptees their birth records",
+              "Boy adopted days before Christmas"):
+        assert kept(t), t
 
 
 def test_same_headline_counts_once_and_failures_are_counted():
