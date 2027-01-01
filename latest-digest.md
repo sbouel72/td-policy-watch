@@ -1,8 +1,8 @@
 # Policy digest
 
-1 January 2027, 05:19 UTC · Unverified news leads
+1 January 2027, 14:29 UTC · Unverified news leads
 
-**3 new leads to check. No change to tracked bills.**
+**8 new leads to check. No change to tracked bills.**
 
 ## News leads
 
@@ -10,9 +10,14 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [orphancare-tea-party-adoption-baby-trafficking](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEhwY1VVMV9iVVVzcmZHaDBkZGdNa21ZSEJQYkI2OFpXN290Q1hUTTFScXdQcUV5NG05M0gtbE1kQ1pkVTRYV0h2SEJoUFJlWDlCeEhxWXZwM2w1dm0tMUNUakpYdzk2d3JqMm9Rc08xNDVudUItQjJNenFRcUc3RzdNdnQ4c2tSUkwxRE13V1U5TlNOX1Fxd1kxM3FtLVdBT000T2pENjBybFBrei1sUmt3SFFrMGUxd0tBSzlkeVRhcHRYa3BZTmJFSkHSAdIBQVVfeXFMTW9Wc21fQnY5eUdlRTZPOGZGVldSQ2pBSUVsaVE5WmphX0xtTl9XaTNGMnVfdUswSHRtTE44YjEzelNDOFoxbG5yWkNsMzNseHNEclVpbW9yOFRUeUh3ZVJuZTdwdW5ja0lEVHJ0MF94WUxrN2R1cnN2UWZYeUQ0ejNDQzZZMVQ2czBOdEthTF9LSThMR3pzNDA0ZkItczFjNTBWZkV3Q1JQRkFYZjI1dmN1UEdJLVlZVGNzNFpoX0pkNHR4Q044cWozMURDdHhvbGR3?oc=5) | CILISOS | 31 Dec | Child trafficking |
-| [Victims of Georgia adoption scandal seek biological parents](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeUtCUjlCeXV5X1FaTVV3eVlEVnVjanFHMHNqeDNUUGZ2NnZlNkRHYVZNXzFHR1I2QnQ2b0Y3bkp6cHlkZVlMYnhMYjgwUjlONzZ2MTRMWFVvYm5lQ3BTU1RtamkzSndwd1gteVB3Tk92OTdvbElsYUxaQl9RVUNBeUpQVW1faDBmeGstUnhCX3NTQnhyV1FxMnZ3ODI?oc=5) | DW.com | 31 Dec | Child trafficking |
-| [Who was Philomena Lee? All about adoption rights campaigner as she dies at 93](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3plRUpMOGVpdTlyWWwwb2FjZWRhWEgzRUlkWHA0SldmZy0wS0FuREEwSTdMVUlSQS1mb2lKTy0tRjA0MjRqNWdIOGt5d3RnZmRTT2wwREhDN29QY1B1ZUdZeDFrbEwwdE1kdml5cnlyQ1BaQ19YUG5hV3hzSm12ZTlQWXZyWmdyeXNacXVvR2hPTVN0RnR6TFkyQnhiUkJBcG9tOTRnUjJoTGhD?oc=5) | primetimer.com | 30 Dec | Forced adoption |
+| [India tightened its adoption rules a decade ago. Yet, in Amravati, a nursing home sold babies](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOdUZKZ2FzWnNJb2pnY3luU2JDMzdJUzR1ZGNycVJGTkhJamtCOEFrcmVXSkNPUFJfZk50T0ZOLTZKbHB3RmdiYlBJWnl5OUxEbHpDUzRlSHFzOTlBX3JDV1RiYjVfQWE1SGdSLVg5Q0Q0ejNNOWZyTTlEaTQ1VVlRR0x6RktGSFZMMTJPOXh4QW15bkFkcU1NNnNoUnRZUDFNMlYwWU1mSkxPeHUzVTE1QVFNclEwYzZiMlNyTE80VVJLZjRvNDlnZmo4bTQxa3RkQkNqc0NaZ0c0UTVGUHNtSnlNcWRXd3FBLXplNjlCaGdBYzAyeWlhQTRKVDJfeUlTaGtNYUoyMjVDcFJqelBIbGxmTVhIYXBzMUlKNk11RWJ3MnpNWDFYNmNWOExWSXM4VGlYTm05N2N2UnRGcngzVmkzd1pPSkFJWGh6WDhEYlZyNEJIS2FzSGdoSG14Q1NIajhpMk930gGOAkFVX3lxTFBDSXBWaVdSWnMyb2pveXZCbDNTM1ZiT0pybEROYUMxUDl0YXdCOGd6ekhGd012QjN5dWU4eTdGdmdpalVLRE00eVp0ZjZQU3FKTE9aZzhvQm14WXlmZFdlQjRRbVRLcVBMNXpWb0E2MERmVGFzNGMwVVVZM2xTVEIwUDdjNDVRbDlCS1ZRalRsZEFuWHdKT0lESjVkLXRDNTAwYWRqY0R1c3NNM0c0cy1fZzBzS0ZBRWoyM3A3NlczTGtGMjJtOFBzdXlPUk1IamxDbEpxR3dVdDFJRmxLcjRhYUExUFdTVmVoY29RMkdwc3JHTm52U1dNSzNrTHgyb1QyLUxtR2NiRGQwb29PZw?oc=5) | The Times of India | 1 Jan | Child trafficking |
+| [\[Everywhere\] After 50 years of questioning, adoptee artist finds family who never stopped searching](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1Z3pnVlM4eVlvVTZMM0E1ZS1ndVlqdUJaTzRTLTdKaTRsUXBjd3pOY05DdGJkODA5TE1hWUtSLUJvYnhpVmRCS0dfbnFSZ25fQzVybTVKcw?oc=5) | The Korea Herald | 1 Jan | Adoptee rights |
+| [Live Action News' must-read article series of 2026: Adoption, IVG, sex ed](https://news.google.com/rss/articles/CBMifkFVX3lxTE9VSC0zMGhxbHRLSmk3MjZwVXFzUktQdF95QURMYmN3WVpkYTE0bkJQVXVWYVlfamw3SkdldllRa21oLVFWQW1GUjhGOVQzN0FEdHU2TThReV84VHlDcVNLRm5PaXgzcVRrUWRxTmNjMTVkM200ZnA0azl1X082QQ?oc=5) | Live Action | 31 Dec | Adoption records |
+| [Irish adoption rights campaigner who inspired film 'Philomena' dies aged 93](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTV1VV9wOEp1SHZycjV3MVdsX0xQTUpzMkdkQ0I3VUEzZEdtZUk2MS1lQnVZOGZfbHNDNDc5c0pvYmxHMmNZQUtwbGJTaUlQSmV1WGtIZWtTN2NlZVI0Q0pjRE9rWm1PYUdueV9zQm1WUm0xQmJQem5vWHhnTHlfblRYVGliS1B3SFE?oc=5) | Yahoo News UK | 30 Dec | Mother and baby homes |
+| [Philomena Lee, adoption rights campaigner, has died](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTNmQ0M1d3V3REk3Y2p6UmNNamNuR0J5aUFWLUFMRDNaUjZ6S1Z2NWNfMEpwOE1YSE9wOFlqdWF4Y3BVYlZoZl9vd1FtdGlxcFhCSnBfaW10SjNMTzF6TlZkWDZWQkU3SW5uOWlicHYyWWdJTDBLMHNBZUktY0RIQUlLMzZpcnpw?oc=5) | www.mojkraj.hr | 30 Dec | Mother and baby homes |
+| [Adoption rights campaigner Philomena Lee has died aged 93](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVU0aWJTank1LVdiOU95OVNXcU5fbHhWeE1RV05qQjJabXdoek81WlotUVdQNm9NVG1XcDhkNDNXcEptRDh0VnZLTkxIMlk4Q2YxNFFoU1piX0dJbzhMdkRZb1QyeHJ6alRHRVROVmg1ODMxVk5hb0ZIVUdoWE1HQXdtWllqMTNXNElqeF9SdWpWS3kzZm1Pb3BPT2JLUEZGdWRadG5iQ0xldFRQelRGVnV3?oc=5) | Irish Independent | 30 Dec | Mother and baby homes |
+| [Magdalene laundry](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oMmtQMjlqNl8tNlRrQnk4YWdydzZ0Q1FWYmY3SmRSdktSMWU4WVg0Qk9NcXlvT2F6SnNkT3Z0cXN1S0JSa01fVHFmUmFPd3c3NmloOEp5TWN0akVaeU1Z?oc=5) | Britannica | 30 Dec | Mother and baby homes |
+| [The Tuam babies of Ireland \| Excavation, Exhumed, Bon Secours, Catherine Corless, Burial, & Facts](https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZTlCNWhSWmRBeHZ5NU9kdG1UelZsYzRuaVJHX0g0Q2t6U3UwMUZEWFh6SWlPUXRna3o1TU1tbVVwQXNoYVdUSy1oRWFMUldqSmxfVkxGYU5leVFVYVBoVTA1UE16aDlrNmFV?oc=5) | Britannica | 30 Dec | Mother and baby homes |
 
 ## Tracked bills
 
