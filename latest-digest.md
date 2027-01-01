@@ -1,8 +1,8 @@
 # Policy digest
 
-31 December 2026, 23:08 UTC · Unverified news leads
+1 January 2027, 05:19 UTC · Unverified news leads
 
-**4 new leads to check. No change to tracked bills.**
+**3 new leads to check. No change to tracked bills.**
 
 ## News leads
 
@@ -10,10 +10,9 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [Passing of mother-and-baby homes campaigner](https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2JXbklxSDEyb0R4YXlLUW1GQy14bEwwNTZhWEJQYVdDbFRRNGdYY09KMGc1TXBVOHpZQThXX0FPMl85QlF4RHRIRUY1OTBONVlXRW1oQ1pDa2IxNGNtRDhCX2ZaREVzM0ZSV1E5RmFUM1hfalRwVlNfZi1uQTJKVVpmcjVKYlFtRDY4NV9B?oc=5) | Nenagh Guardian | 31 Dec | Mother and baby homes |
-| [Adoption rights campaigner Philomena dies](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5dVJUQzRKai14RlpSQWRlT1hoUXFtdTdWOUMxM2Q3VkU2ZENEa1llMGtmdGRGOUNRSFhpM0V5dXBuLU1XcEdzOA?oc=5) | Dawn | 31 Dec | Adoption records |
-| [Philomena Lee Dies at 93 After Adoption Rights Campaign](https://news.google.com/rss/articles/CBMibkFVX3lxTE9helhDUkh5bFp5RDBfaUk0ZXR2TENlRlgyYTNTMWNOczNxQy10ZS1QWndIV3VleFZ2blo3NTNvR1gwSUI1X0ZiaDJhMDlnd2oyUF9jVC05T05FS0liR1hPYTZCTzIzQVhGd25LR05n?oc=5) | cwibc.co.id | 30 Dec | Adoption records |
-| [How European adoption agencies exploited raped women after the 1971 Bangladesh Liberation War and trafficked their babies](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQejdHaGJjeEZCX2NhSmZiVjA0a3NQWmNZVWhvblZGTk9hOTkyZVRZM29weTYwMXhUOHBuaS0tb29rVjQtd0ZhTjROMGJoa0oyZ1RpRzByYlg2SXcxNWJNdmxLVlMwRzRmNUVIVFRZVXRIQ2hoRERzTUQ4dUNRUEpQZjFRM1lUdGltd3VFdXZWeEkzWFVSQnZteEMxS1ZKZ3JVOGtNR2xkWUdqTHlObUhkNTYtX2FVcnhsVkhWMnRyVjhIMFAtdTRubU41Q1lPZVIyRTRGOWNFTDNDeHZNT0E?oc=5) | OpIndia | 18 Dec | Child protection |
+| [orphancare-tea-party-adoption-baby-trafficking](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEhwY1VVMV9iVVVzcmZHaDBkZGdNa21ZSEJQYkI2OFpXN290Q1hUTTFScXdQcUV5NG05M0gtbE1kQ1pkVTRYV0h2SEJoUFJlWDlCeEhxWXZwM2w1dm0tMUNUakpYdzk2d3JqMm9Rc08xNDVudUItQjJNenFRcUc3RzdNdnQ4c2tSUkwxRE13V1U5TlNOX1Fxd1kxM3FtLVdBT000T2pENjBybFBrei1sUmt3SFFrMGUxd0tBSzlkeVRhcHRYa3BZTmJFSkHSAdIBQVVfeXFMTW9Wc21fQnY5eUdlRTZPOGZGVldSQ2pBSUVsaVE5WmphX0xtTl9XaTNGMnVfdUswSHRtTE44YjEzelNDOFoxbG5yWkNsMzNseHNEclVpbW9yOFRUeUh3ZVJuZTdwdW5ja0lEVHJ0MF94WUxrN2R1cnN2UWZYeUQ0ejNDQzZZMVQ2czBOdEthTF9LSThMR3pzNDA0ZkItczFjNTBWZkV3Q1JQRkFYZjI1dmN1UEdJLVlZVGNzNFpoX0pkNHR4Q044cWozMURDdHhvbGR3?oc=5) | CILISOS | 31 Dec | Child trafficking |
+| [Victims of Georgia adoption scandal seek biological parents](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeUtCUjlCeXV5X1FaTVV3eVlEVnVjanFHMHNqeDNUUGZ2NnZlNkRHYVZNXzFHR1I2QnQ2b0Y3bkp6cHlkZVlMYnhMYjgwUjlONzZ2MTRMWFVvYm5lQ3BTU1RtamkzSndwd1gteVB3Tk92OTdvbElsYUxaQl9RVUNBeUpQVW1faDBmeGstUnhCX3NTQnhyV1FxMnZ3ODI?oc=5) | DW.com | 31 Dec | Child trafficking |
+| [Who was Philomena Lee? All about adoption rights campaigner as she dies at 93](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3plRUpMOGVpdTlyWWwwb2FjZWRhWEgzRUlkWHA0SldmZy0wS0FuREEwSTdMVUlSQS1mb2lKTy0tRjA0MjRqNWdIOGt5d3RnZmRTT2wwREhDN29QY1B1ZUdZeDFrbEwwdE1kdml5cnlyQ1BaQ19YUG5hV3hzSm12ZTlQWXZyWmdyeXNacXVvR2hPTVN0RnR6TFkyQnhiUkJBcG9tOTRnUjJoTGhD?oc=5) | primetimer.com | 30 Dec | Forced adoption |
 
 ## Tracked bills
 
