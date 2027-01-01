@@ -1,8 +1,8 @@
 # Policy digest
 
-1 January 2027, 14:29 UTC · Unverified news leads
+1 January 2027, 23:15 UTC · Unverified news leads
 
-**8 new leads to check. No change to tracked bills.**
+**1 new lead to check. No change to tracked bills.**
 
 ## News leads
 
@@ -10,14 +10,7 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [India tightened its adoption rules a decade ago. Yet, in Amravati, a nursing home sold babies](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOdUZKZ2FzWnNJb2pnY3luU2JDMzdJUzR1ZGNycVJGTkhJamtCOEFrcmVXSkNPUFJfZk50T0ZOLTZKbHB3RmdiYlBJWnl5OUxEbHpDUzRlSHFzOTlBX3JDV1RiYjVfQWE1SGdSLVg5Q0Q0ejNNOWZyTTlEaTQ1VVlRR0x6RktGSFZMMTJPOXh4QW15bkFkcU1NNnNoUnRZUDFNMlYwWU1mSkxPeHUzVTE1QVFNclEwYzZiMlNyTE80VVJLZjRvNDlnZmo4bTQxa3RkQkNqc0NaZ0c0UTVGUHNtSnlNcWRXd3FBLXplNjlCaGdBYzAyeWlhQTRKVDJfeUlTaGtNYUoyMjVDcFJqelBIbGxmTVhIYXBzMUlKNk11RWJ3MnpNWDFYNmNWOExWSXM4VGlYTm05N2N2UnRGcngzVmkzd1pPSkFJWGh6WDhEYlZyNEJIS2FzSGdoSG14Q1NIajhpMk930gGOAkFVX3lxTFBDSXBWaVdSWnMyb2pveXZCbDNTM1ZiT0pybEROYUMxUDl0YXdCOGd6ekhGd012QjN5dWU4eTdGdmdpalVLRE00eVp0ZjZQU3FKTE9aZzhvQm14WXlmZFdlQjRRbVRLcVBMNXpWb0E2MERmVGFzNGMwVVVZM2xTVEIwUDdjNDVRbDlCS1ZRalRsZEFuWHdKT0lESjVkLXRDNTAwYWRqY0R1c3NNM0c0cy1fZzBzS0ZBRWoyM3A3NlczTGtGMjJtOFBzdXlPUk1IamxDbEpxR3dVdDFJRmxLcjRhYUExUFdTVmVoY29RMkdwc3JHTm52U1dNSzNrTHgyb1QyLUxtR2NiRGQwb29PZw?oc=5) | The Times of India | 1 Jan | Child trafficking |
-| [\[Everywhere\] After 50 years of questioning, adoptee artist finds family who never stopped searching](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1Z3pnVlM4eVlvVTZMM0E1ZS1ndVlqdUJaTzRTLTdKaTRsUXBjd3pOY05DdGJkODA5TE1hWUtSLUJvYnhpVmRCS0dfbnFSZ25fQzVybTVKcw?oc=5) | The Korea Herald | 1 Jan | Adoptee rights |
-| [Live Action News' must-read article series of 2026: Adoption, IVG, sex ed](https://news.google.com/rss/articles/CBMifkFVX3lxTE9VSC0zMGhxbHRLSmk3MjZwVXFzUktQdF95QURMYmN3WVpkYTE0bkJQVXVWYVlfamw3SkdldllRa21oLVFWQW1GUjhGOVQzN0FEdHU2TThReV84VHlDcVNLRm5PaXgzcVRrUWRxTmNjMTVkM200ZnA0azl1X082QQ?oc=5) | Live Action | 31 Dec | Adoption records |
-| [Irish adoption rights campaigner who inspired film 'Philomena' dies aged 93](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTV1VV9wOEp1SHZycjV3MVdsX0xQTUpzMkdkQ0I3VUEzZEdtZUk2MS1lQnVZOGZfbHNDNDc5c0pvYmxHMmNZQUtwbGJTaUlQSmV1WGtIZWtTN2NlZVI0Q0pjRE9rWm1PYUdueV9zQm1WUm0xQmJQem5vWHhnTHlfblRYVGliS1B3SFE?oc=5) | Yahoo News UK | 30 Dec | Mother and baby homes |
-| [Philomena Lee, adoption rights campaigner, has died](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTNmQ0M1d3V3REk3Y2p6UmNNamNuR0J5aUFWLUFMRDNaUjZ6S1Z2NWNfMEpwOE1YSE9wOFlqdWF4Y3BVYlZoZl9vd1FtdGlxcFhCSnBfaW10SjNMTzF6TlZkWDZWQkU3SW5uOWlicHYyWWdJTDBLMHNBZUktY0RIQUlLMzZpcnpw?oc=5) | www.mojkraj.hr | 30 Dec | Mother and baby homes |
-| [Adoption rights campaigner Philomena Lee has died aged 93](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVU0aWJTank1LVdiOU95OVNXcU5fbHhWeE1RV05qQjJabXdoek81WlotUVdQNm9NVG1XcDhkNDNXcEptRDh0VnZLTkxIMlk4Q2YxNFFoU1piX0dJbzhMdkRZb1QyeHJ6alRHRVROVmg1ODMxVk5hb0ZIVUdoWE1HQXdtWllqMTNXNElqeF9SdWpWS3kzZm1Pb3BPT2JLUEZGdWRadG5iQ0xldFRQelRGVnV3?oc=5) | Irish Independent | 30 Dec | Mother and baby homes |
-| [Magdalene laundry](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oMmtQMjlqNl8tNlRrQnk4YWdydzZ0Q1FWYmY3SmRSdktSMWU4WVg0Qk9NcXlvT2F6SnNkT3Z0cXN1S0JSa01fVHFmUmFPd3c3NmloOEp5TWN0akVaeU1Z?oc=5) | Britannica | 30 Dec | Mother and baby homes |
-| [The Tuam babies of Ireland \| Excavation, Exhumed, Bon Secours, Catherine Corless, Burial, & Facts](https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZTlCNWhSWmRBeHZ5NU9kdG1UelZsYzRuaVJHX0g0Q2t6U3UwMUZEWFh6SWlPUXRna3o1TU1tbVVwQXNoYVdUSy1oRWFMUldqSmxfVkxGYU5leVFVYVBoVTA1UE16aDlrNmFV?oc=5) | Britannica | 30 Dec | Mother and baby homes |
+| [Philomena Lee spent 50 years searching for the baby boy she was forced to give up for adoption, and she has now sadly passed away at the age of 93 😔 Her family confirmed she died in St Albans in the early hours of Tuesday morning following a short illness. Back in the 1950s, Philomena gave birth to her son in a mother-and-baby home in Ireland before being forced to give him up to a wealthy American couple. She repeatedly asked the nuns to help her find a job in Ireland so she could keep him, but they insisted he had to be adopted into a good home. "I remember how much I cried when he was taken away and I still think of him every day." "I didn't even get the chance to give him a cuddle." "I saw his little face looking out of the window of the car." "That has never left me." Unknown to Philomena, her son was renamed Michael Hess and went on to become a senior lawyer who advised US presidents including Ronald Reagan and George Bush Sr. He visited the nuns three times to search fo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEtLNmFMRzh4Sm1ueU1wdnlwUUY4M1p1X0EtQU4tQUo5TVZhM0dINFF3N0hJNGdkTzQyM0dzOVRPekNxckZvWDg4Nkl3N2VSTEFIeEV5UVRUUXlTSTcwYjJ0aUJSV1Jkek1mbmZxdlBqZEpYM1J2V2dwTDJiSllwdEI1V1hQeVY3SlZpY0w2dm4zRjlIYlhZTkxJaHdrT1ZKeGNLUmFnV2FpdmdpYjRISnQ0ZnNYLWJQekxMNWE1R045Ny1QMmROQWkwVmc4X2ZMbHROVzBHSTJzRzE1X2hmamZrbEhNZw?oc=5) | Facebook | 30 Dec | Child trafficking |
 
 ## Tracked bills
 
