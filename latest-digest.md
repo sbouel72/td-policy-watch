@@ -1,6 +1,6 @@
 # Policy digest
 
-1 January 2027, 23:15 UTC · Unverified news leads
+2 January 2027, 04:49 UTC · Unverified news leads
 
 **1 new lead to check. No change to tracked bills.**
 
@@ -10,7 +10,7 @@ Check each one at its source before citing it.
 
 | Headline | Source | Published | Topic |
 | --- | --- | --- | --- |
-| [Philomena Lee spent 50 years searching for the baby boy she was forced to give up for adoption, and she has now sadly passed away at the age of 93 😔 Her family confirmed she died in St Albans in the early hours of Tuesday morning following a short illness. Back in the 1950s, Philomena gave birth to her son in a mother-and-baby home in Ireland before being forced to give him up to a wealthy American couple. She repeatedly asked the nuns to help her find a job in Ireland so she could keep him, but they insisted he had to be adopted into a good home. "I remember how much I cried when he was taken away and I still think of him every day." "I didn't even get the chance to give him a cuddle." "I saw his little face looking out of the window of the car." "That has never left me." Unknown to Philomena, her son was renamed Michael Hess and went on to become a senior lawyer who advised US presidents including Ronald Reagan and George Bush Sr. He visited the nuns three times to search fo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEtLNmFMRzh4Sm1ueU1wdnlwUUY4M1p1X0EtQU4tQUo5TVZhM0dINFF3N0hJNGdkTzQyM0dzOVRPekNxckZvWDg4Nkl3N2VSTEFIeEV5UVRUUXlTSTcwYjJ0aUJSV1Jkek1mbmZxdlBqZEpYM1J2V2dwTDJiSllwdEI1V1hQeVY3SlZpY0w2dm4zRjlIYlhZTkxJaHdrT1ZKeGNLUmFnV2FpdmdpYjRISnQ0ZnNYLWJQekxMNWE1R045Ny1QMmROQWkwVmc4X2ZMbHROVzBHSTJzRzE1X2hmamZrbEhNZw?oc=5) | Facebook | 30 Dec | Child trafficking |
+| [A Colorado Man, 46, Thought He’d ‘Missed That Boat’ on Having Kids. Then a 29-Year-Old Adoptee Left Him a Voicemail, and a DNA Test Confirmed She’s His Daughter](https://news.google.com/rss/articles/CBMieEFVX3lxTE9INkRQakl6XzVPYTVDdHctQW85M3VRdlViXzNGYXphdzVaWVZwS3NkUDk5Tm9ZSjNtUlZZX0swd1l6ZVhoeHVYdktveDVsdWZOZDZEdGV0WGlLNllJbFFZS0dpNWEzc0ZmZ0FCRkZlMFg2QjVoMEZTaA?oc=5) | AOL.com | 31 Dec | Adoptee rights |
 
 ## Tracked bills
 
